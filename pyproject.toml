@@ -1,0 +1,14 @@
+[project]
+name = "canon-memory"
+version = "0.1.0"
+description = "双轨长期记忆内核：可改口的状态 fact，加上只追加的经历 note"
+requires-python = ">=3.11"
+dependencies = [
+  "langgraph",
+  "langchain-core",
+  "langchain-openai",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

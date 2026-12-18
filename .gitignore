@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 密钥与本地数据
+.env
+secrets/.env
+*.db
+data/*.db
+data/dev_session.json
+data/dev_session.md
+
+# 编辑器
+.DS_Store
+.idea/
+.vscode/
